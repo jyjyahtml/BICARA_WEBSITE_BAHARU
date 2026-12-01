@@ -1,0 +1,19 @@
+BICARA — LAMAN WEB SIAP DIGUNAKAN
+
+KANDUNGAN FOLDER
+- index.html : fail utama website. Buka fail ini untuk melihat website.
+- assets/ : semua gambar, banner, watak anime, poster dan video yang digunakan oleh website.
+- NOTA_RUJUKAN/ : dokumen Word nota sebagai bahan rujukan sahaja.
+
+CARA MEMBUKA WEBSITE
+1. Ekstrak folder ZIP ini.
+2. Buka folder BICARA_WEBSITE_BAHARU.
+3. Klik dua kali fail index.html untuk membuka website dalam pelayar.
+4. Untuk melihat fungsi sepenuhnya semasa mengedit, buka folder ini melalui Visual Studio Code dan jalankan index.html menggunakan Live Server.
+
+PENTING
+- Tidak perlu menyalin atau menampal sebarang kod ke dalam Visual Studio Code.
+- Jangan pindahkan index.html keluar daripada folder ini.
+- Jangan pindahkan atau menukar nama folder assets kerana website memerlukan fail di dalamnya.
+- Video simulasi ditetapkan autoplay tanpa bunyi pada permulaan; bunyi boleh dihidupkan melalui kawalan pemain.
+- NOTA_RUJUKAN mengandungi dokumen Word sahaja dan bukan fail yang perlu dimasukkan secara manual ke dalam kod.
